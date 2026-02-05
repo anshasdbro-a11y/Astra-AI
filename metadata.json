@@ -1,0 +1,8 @@
+{
+  "name": "Astra AI",
+  "description": "A high-performance, minimalist AI assistant featuring real-time web search, image generation, and deep reasoning capabilities in a sleek monochrome aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
